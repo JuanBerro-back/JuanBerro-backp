@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Juan Berro — Desarrollador Full-Stack, aprendiz ADSO SENA Bucaramanga.">
+  <meta name="author" content="Juan Berro">
+  <title>Juan Berro · Full-Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#inicio" class="nav__logo">juan<b>.</b>dev</a>
+
+    <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+    <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú de navegación">
+      <b></b>
+    </label>
+
+    <ul class="nav__links" id="menu-links" role="list">
+      <li><a href="#sobre-mi">about.md</a></li>
+      <li><a href="#skills">skills.json</a></li>
+      <li><a href="#proyectos">projects/</a></li>
+      <li><a href="#contacto">contact.sh</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <p class="tag">// aprendiz ADSO · SENA Bucaramanga</p>
+
+    <div class="terminal">
+      <p class="terminal__bar"><b class="dot"></b><b class="dot"></b><b class="dot"></b>bash — juan@sena</p>
+      <pre class="terminal__body"><code><span class="prompt">juan@sena</span><span class="path">~</span><span class="sym">$</span> whoami
+<strong>Juan Berro</strong> — Desarrollador Full-Stack
+
+<span class="prompt">juan@sena</span><span class="path">~</span><span class="sym">$</span> cat lema.txt
+Construyo soluciones ágiles, APIs potentes
+y proyectos creativos con TypeScript, Python,
+React y Node.js<span class="cursor" aria-hidden="true"></span></code></pre>
+    </div>
+
+    <div class="hero__cta">
+      <a href="#proyectos" class="btn btn--primary">cd proyectos/</a>
+      <a href="#contacto" class="btn btn--ghost">./contactame.sh</a>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+
+    <section class="section" id="sobre-mi" aria-labelledby="titulo-sobremi">
+      <p class="tag">// about.md</p>
+      <div class="about">
+        <figure class="about__photo">
+          <img src="juan-berro.jpg" alt="Foto de Juan Berro, desarrollador de software" width="220" height="220" loading="lazy">
+          <figcaption>juan-berro.jpg</figcaption>
+        </figure>
+        <div class="about__text">
+          <h2 id="titulo-sobremi">Sobre mí</h2>
+          <p>Soy Juan Berro, desarrollador de software apasionado por TypeScript, Python, React, Node.js,
+             Tailwind CSS, JavaScript, HTML y CSS. Me encanta construir soluciones ágiles, APIs potentes
+             y proyectos creativos.</p>
+          <p class="muted">Actualmente aprendo en el programa ADSO del SENA Bucaramanga.
+             Domino <code>Python</code>, <code>React</code>, <code>TypeScript</code> y <code>Node.js</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="titulo-skills">
+      <p class="tag">// skills.json</p>
+      <h2 id="titulo-skills">Skills</h2>
+      <dl class="skills">
+        <dt>typescript</dt>
+        
+
+        <dt>python</dt>
+        
+        <dt>react</dt>
+       
+
+        <dt>javascript</dt>
+        
+        <dt>node.js</dt>
+       
+
+        <dt>tailwindcss</dt>
+        
+        <dt>html_css</dt>
+       
+
+        <dt>git</dt>
+        
+      </dl>
+    </section>
+
+    <section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
+      <p class="tag">// projects/</p>
+      <h2 id="titulo-proyectos">Proyectos</h2>
+      <div class="proyectos" role="list">
+
+        <article class="proyecto destacado" role="listitem">
+          <p class="proyecto__path">~/proyectos/api-whatsapp-pedidos</p>
+          <h3>API WhatsApp para Pedidos</h3>
+          <p>Sistema automatizado en Python y FastAPI para recepción y gestión de pedidos vía WhatsApp.</p>
+          <ul class="proyecto__stack" role="list">
+            <li>Python</li><li>FastAPI</li><li>WhatsApp API</li><li>SQLAlchemy</li><li>SQLite</li>
+          </ul>
+          <a href="https://github.com/JuanBerro-back/prueba-de-api-de-whatsapp-por-pedidos" target="_blank" rel="noopener noreferrer" class="proyecto__link">git clone → GitHub</a>
+        </article>
+
+        <article class="proyecto destacado" role="listitem">
+          <p class="proyecto__path">~/proyectos/geolocalizacion</p>
+          <h3>Geolocalización y Mapas</h3>
+          <p>Aplicación Python y Flask con Geopy y Folium para posicionamiento y mapas interactivos.</p>
+          <ul class="proyecto__stack" role="list">
+            <li>Python</li><li>Flask</li><li>Geopy API</li><li>Folium</li><li>JavaScript</li>
+          </ul>
+          <a href="https://github.com/JuanBerro-back/geolocalizacion" target="_blank" rel="noopener noreferrer" class="proyecto__link">git clone → GitHub</a>
+        </article>
+
+        <article class="proyecto" role="listitem">
+          <p class="proyecto__path">~/proyectos/calculadora-con-publicidad</p>
+          <h3>Calculadora con Publicidad</h3>
+          <p>Calculadora web interactiva en Python y Flask con integración publicitaria dinámica.</p>
+          <ul class="proyecto__stack" role="list">
+            <li>Python</li><li>Flask</li><li>JavaScript</li><li>Jinja2</li>
+          </ul>
+          <a href="https://github.com/JuanBerro-back/calculadora-con-publicidad" target="_blank" rel="noopener noreferrer" class="proyecto__link">git clone → GitHub</a>
+        </article>
+
+        <article class="proyecto" role="listitem">
+          <p class="proyecto__path">~/proyectos/dev-portfolio</p>
+          <h3>Portafolio Personal</h3>
+          <p>Portafolio web profesional en React 18, TypeScript y Vite.</p>
+          <ul class="proyecto__stack" role="list">
+            <li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li>
+          </ul>
+          <a href="https://github.com/JuanBerro-back/dev-portfolio" target="_blank" rel="noopener noreferrer" class="proyecto__link">git clone → GitHub</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+      <p class="tag">// contact.sh</p>
+      <h2 id="titulo-contacto">Contacto</h2>
+      <form class="form" action="#" method="post" aria-label="Formulario de contacto">
+        <div class="form__row">
+          <label for="nombre">nombre
+            <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="Tu nombre">
+          </label>
+          <label for="correo">correo
+            <input type="email" id="correo" name="correo" required autocomplete="email" placeholder="tu@correo.com">
+          </label>
+        </div>
+        <label for="mensaje">mensaje
+          <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe tu mensaje"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary">./enviar --mensaje</button>
+      </form>
+      <address class="social" aria-label="Redes sociales y contacto">
+        <a href="https://github.com/JuanBerro-back" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/juan-berro" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:juan.berro.dev@example.com">Correo</a>
+      </address>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p># hecho solo con HTML y CSS — curso de ADSO, SENA <time datetime="2026">2026</time></p>
+  </footer>
+
+</body>
+</html>
